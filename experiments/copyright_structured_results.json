@@ -1,0 +1,988 @@
+{
+  "question_count": 20,
+  "initial_10_evaluation": {
+    "baseline_retrieval": {
+      "hit_at_1": 0.5,
+      "hit_at_3": 0.8
+    },
+    "flat_retrieval": {
+      "hit_at_1": 0.9,
+      "hit_at_3": 1.0
+    },
+    "structured_retrieval": {
+      "hit_at_1": 0.9,
+      "hit_at_3": 1.0
+    },
+    "flat_evidence_hit_at_3": 0.8,
+    "structured_evidence_hit_at_3": 1.0,
+    "combined_context_evidence_hit_at_3": 1.0
+  },
+  "flat_chunk_count": 1994,
+  "structured_chunk_count": 2585,
+  "baseline_retrieval": {
+    "hit_at_1": 0.55,
+    "hit_at_3": 0.75
+  },
+  "flat_retrieval": {
+    "hit_at_1": 0.85,
+    "hit_at_3": 1.0
+  },
+  "structured_retrieval": {
+    "hit_at_1": 0.8,
+    "hit_at_3": 0.95
+  },
+  "flat_evidence_hit_at_3": 0.85,
+  "combined_context_evidence_hit_at_3": 0.95,
+  "structured_evidence_hit_at_3": 0.9,
+  "rerank_cost": {
+    "calls": 40,
+    "seconds": 41.098,
+    "total_tokens": 166521
+  },
+  "questions": [
+    {
+      "question": "제품을 단순하게 촬영한 사진도 모두 저작권으로 보호받나요?",
+      "gold": [
+        "98다43366"
+      ],
+      "baseline": [
+        "2005도3130",
+        "98다43366",
+        "98다43366"
+      ],
+      "flat_reranked": [
+        "98다43366",
+        "2005도3130",
+        "2008다44542"
+      ],
+      "structured": [
+        "98다43366",
+        "2008다44542",
+        "2005도3130"
+      ],
+      "sections": [
+        "법리",
+        "구체적 판단",
+        "이유"
+      ],
+      "context_sections": [
+        "98다43366:법리",
+        "2008다44542:구체적 판단",
+        "2008다44542:법리",
+        "2005도3130:이유",
+        "2005도3130:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.888,
+        "input_tokens": 4132,
+        "output_tokens": 12,
+        "total_tokens": 4144
+      },
+      "structured_rerank_usage": {
+        "seconds": 1.493,
+        "input_tokens": 4129,
+        "output_tokens": 12,
+        "total_tokens": 4141
+      }
+    },
+    {
+      "question": "게임 캐릭터가 달라도 게임 규칙과 진행 방식이 비슷하면 저작권 침해가 될 수 있나요?",
+      "gold": [
+        "2017다212095"
+      ],
+      "baseline": [
+        "2017다212095",
+        "2007다63409",
+        "2007다63409"
+      ],
+      "flat_reranked": [
+        "2017다212095",
+        "2002도965",
+        "2012다73493"
+      ],
+      "structured": [
+        "2017다212095",
+        "2012다55068",
+        "2007다63409"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "법리"
+      ],
+      "context_sections": [
+        "2017다212095:이유",
+        "2017다212095:이유",
+        "2012다55068:이유",
+        "2007다63409:법리",
+        "2007다63409:이유"
+      ],
+      "flat_evidence_hit": false,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.965,
+        "input_tokens": 4482,
+        "output_tokens": 12,
+        "total_tokens": 4494
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.993,
+        "input_tokens": 4741,
+        "output_tokens": 12,
+        "total_tokens": 4753
+      }
+    },
+    {
+      "question": "독창적인 아이디어만 가져오고 문장 표현은 다르게 작성해도 저작권 침해인가요?",
+      "gold": [
+        "97마330"
+      ],
+      "baseline": [
+        "97마330",
+        "98도112",
+        "97마330"
+      ],
+      "flat_reranked": [
+        "97마330",
+        "98도112",
+        "93다3073"
+      ],
+      "structured": [
+        "97마330",
+        "98도112",
+        "2014다14375"
+      ],
+      "sections": [
+        "구체적 판단",
+        "구체적 판단",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "97마330:구체적 판단",
+        "97마330:이유",
+        "98도112:구체적 판단",
+        "2014다14375:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.977,
+        "input_tokens": 4560,
+        "output_tokens": 12,
+        "total_tokens": 4572
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.937,
+        "input_tokens": 4029,
+        "output_tokens": 12,
+        "total_tokens": 4041
+      }
+    },
+    {
+      "question": "독특한 외관의 카페 건물도 저작권으로 보호받을 수 있나요?",
+      "gold": [
+        "2019도9601"
+      ],
+      "baseline": [
+        "2008도29",
+        "2019도9601",
+        "93다3073"
+      ],
+      "flat_reranked": [
+        "2019도9601",
+        "2017다261981",
+        "2008도29"
+      ],
+      "structured": [
+        "2019도9601",
+        "2017다261981",
+        "2008도29"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "법리"
+      ],
+      "context_sections": [
+        "2019도9601:이유",
+        "2019도9601:이유",
+        "2017다261981:이유",
+        "2017다261981:이유",
+        "2008도29:법리"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.962,
+        "input_tokens": 4481,
+        "output_tokens": 12,
+        "total_tokens": 4493
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.896,
+        "input_tokens": 4424,
+        "output_tokens": 12,
+        "total_tokens": 4436
+      }
+    },
+    {
+      "question": "실제 건축물을 축소한 모형도 별도의 저작물로 보호받을 수 있나요?",
+      "gold": [
+        "2016다227625"
+      ],
+      "baseline": [
+        "2016다227625",
+        "2019도9601",
+        "2008도29"
+      ],
+      "flat_reranked": [
+        "2016다227625",
+        "2017다261981",
+        "2019도9601"
+      ],
+      "structured": [
+        "2016다227625",
+        "2019도9601",
+        "2017다261981"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "이유"
+      ],
+      "context_sections": [
+        "2016다227625:이유",
+        "2016다227625:이유",
+        "2019도9601:이유",
+        "2019도9601:이유",
+        "2017다261981:이유",
+        "2017다261981:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.866,
+        "input_tokens": 4069,
+        "output_tokens": 12,
+        "total_tokens": 4081
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.882,
+        "input_tokens": 4183,
+        "output_tokens": 12,
+        "total_tokens": 4195
+      }
+    },
+    {
+      "question": "다른 웹사이트의 사진으로 연결되는 링크를 제공하면 복제권이나 전시권 침해인가요?",
+      "gold": [
+        "2009다5643"
+      ],
+      "baseline": [
+        "2009다4343",
+        "2017도19025",
+        "2009다5643"
+      ],
+      "flat_reranked": [
+        "2009다4343",
+        "2009다5643",
+        "2008다77405"
+      ],
+      "structured": [
+        "2009다4343",
+        "2009다5643",
+        "2008다77405"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "이유"
+      ],
+      "context_sections": [
+        "2009다4343:이유",
+        "2009다4343:구체적 판단",
+        "2009다5643:이유",
+        "2008다77405:이유"
+      ],
+      "flat_evidence_hit": false,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.857,
+        "input_tokens": 3177,
+        "output_tokens": 12,
+        "total_tokens": 3189
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.959,
+        "input_tokens": 3218,
+        "output_tokens": 12,
+        "total_tokens": 3230
+      }
+    },
+    {
+      "question": "데이터베이스의 일부 자료만 반복적이고 체계적으로 가져가도 침해가 될 수 있나요?",
+      "gold": [
+        "2021도1533",
+        "2023도17354"
+      ],
+      "baseline": [
+        "2021도1533",
+        "2021도1533",
+        "2021도1533"
+      ],
+      "flat_reranked": [
+        "2023도17354",
+        "2021도1533",
+        "2022도11346"
+      ],
+      "structured": [
+        "2023도17354",
+        "2021도1533",
+        "2022도11346"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "법리"
+      ],
+      "context_sections": [
+        "2023도17354:이유",
+        "2023도17354:구체적 판단",
+        "2021도1533:이유",
+        "2021도1533:이유",
+        "2022도11346:법리",
+        "2022도11346:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.115,
+        "input_tokens": 4704,
+        "output_tokens": 12,
+        "total_tokens": 4716
+      },
+      "structured_rerank_usage": {
+        "seconds": 1.309,
+        "input_tokens": 4771,
+        "output_tokens": 12,
+        "total_tokens": 4783
+      }
+    },
+    {
+      "question": "시험이 끝난 뒤 시험문제를 홈페이지에 계속 공개해도 시험 목적 이용인가요?",
+      "gold": [
+        "2021다272001"
+      ],
+      "baseline": [
+        "2021다272001",
+        "2017도19025",
+        "2021다272001"
+      ],
+      "flat_reranked": [
+        "2021다272001",
+        "76도1505",
+        "97도2227"
+      ],
+      "structured": [
+        "2021다272001",
+        "2013도7228",
+        "2017도19025"
+      ],
+      "sections": [
+        "주문",
+        "이유",
+        "법리"
+      ],
+      "context_sections": [
+        "2021다272001:주문",
+        "2021다272001:구체적 판단",
+        "2013도7228:이유",
+        "2017도19025:법리",
+        "2017도19025:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.158,
+        "input_tokens": 4606,
+        "output_tokens": 12,
+        "total_tokens": 4618
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.868,
+        "input_tokens": 3480,
+        "output_tokens": 9,
+        "total_tokens": 3489
+      }
+    },
+    {
+      "question": "회사 직원이 업무 중 만든 프로그램은 항상 회사의 업무상저작물이 되나요?",
+      "gold": [
+        "2021다236111"
+      ],
+      "baseline": [
+        "2012도12828",
+        "2012도12828",
+        "2000도2950"
+      ],
+      "flat_reranked": [
+        "2021다236111",
+        "2007다61168",
+        "2004도8233"
+      ],
+      "structured": [
+        "2021다236111",
+        "2007다61168",
+        "2011다69725"
+      ],
+      "sections": [
+        "법리",
+        "법리",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "2021다236111:법리",
+        "2021다236111:법리",
+        "2007다61168:법리",
+        "2011다69725:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.121,
+        "input_tokens": 4086,
+        "output_tokens": 12,
+        "total_tokens": 4098
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.946,
+        "input_tokens": 4412,
+        "output_tokens": 12,
+        "total_tokens": 4424
+      }
+    },
+    {
+      "question": "다른 사람의 글을 수정하고 작성자 이름을 제대로 표시하지 않으면 명예훼손까지 성립할 수 있나요?",
+      "gold": [
+        "2020도10180"
+      ],
+      "baseline": [
+        "2008다53812",
+        "89다카12824",
+        "89도702"
+      ],
+      "flat_reranked": [
+        "2020도10180",
+        "89다카12824",
+        "94마2217"
+      ],
+      "structured": [
+        "2020도10180",
+        "89다카12824",
+        "94마2217"
+      ],
+      "sections": [
+        "사실관계",
+        "결론",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "2020도10180:사실관계",
+        "2020도10180:사실관계",
+        "89다카12824:결론",
+        "89다카12824:결론",
+        "94마2217:구체적 판단",
+        "94마2217:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.991,
+        "input_tokens": 4354,
+        "output_tokens": 12,
+        "total_tokens": 4366
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.897,
+        "input_tokens": 4481,
+        "output_tokens": 12,
+        "total_tokens": 4493
+      }
+    },
+    {
+      "question": "정식 라이선스 없이 제품키만 판매해도 프로그램 저작권 침해를 도운 책임이 생길 수 있나요?",
+      "gold": [
+        "2021다303134"
+      ],
+      "baseline": [
+        "2021다303134",
+        "2021다303134",
+        "2004도2743"
+      ],
+      "flat_reranked": [
+        "2021다303134",
+        "2001도2900",
+        "2009다80637"
+      ],
+      "structured": [
+        "2021다303134",
+        "2001도2900",
+        "2009다80637"
+      ],
+      "sections": [
+        "구체적 판단",
+        "이유",
+        "이유"
+      ],
+      "context_sections": [
+        "2021다303134:구체적 판단",
+        "2021다303134:구체적 판단",
+        "2001도2900:이유",
+        "2009다80637:이유",
+        "2009다80637:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.726,
+        "input_tokens": 4347,
+        "output_tokens": 9,
+        "total_tokens": 4356
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.873,
+        "input_tokens": 4654,
+        "output_tokens": 12,
+        "total_tokens": 4666
+      }
+    },
+    {
+      "question": "폰트 파일도 컴퓨터프로그램저작물로 보호받을 수 있나요?",
+      "gold": [
+        "98도732"
+      ],
+      "baseline": [
+        "2010도8467",
+        "98도732",
+        "98도732"
+      ],
+      "flat_reranked": [
+        "98도732",
+        "99다23246",
+        "2010도8467"
+      ],
+      "structured": [
+        "98도732",
+        "99다23246",
+        "99다50552"
+      ],
+      "sections": [
+        "사실관계",
+        "사실관계",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "98도732:사실관계",
+        "98도732:사실관계",
+        "99다23246:사실관계",
+        "99다23246:구체적 판단",
+        "99다50552:구체적 판단",
+        "99다50552:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.141,
+        "input_tokens": 4448,
+        "output_tokens": 12,
+        "total_tokens": 4460
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.906,
+        "input_tokens": 3329,
+        "output_tokens": 12,
+        "total_tokens": 3341
+      }
+    },
+    {
+      "question": "저작권이 있는 설계도나 도안에 따라 입체 조형물을 만들면 복제에 해당하나요?",
+      "gold": [
+        "2016도15974"
+      ],
+      "baseline": [
+        "2007다63409",
+        "2012다73493",
+        "2012다73493"
+      ],
+      "flat_reranked": [
+        "2016도15974",
+        "2015도11550",
+        "2019도9601"
+      ],
+      "structured": [
+        "2016도15974",
+        "2007다63409",
+        "92다31309"
+      ],
+      "sections": [
+        "법리",
+        "이유",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "2016도15974:법리",
+        "2016도15974:법리",
+        "2007다63409:이유",
+        "2007다63409:이유",
+        "92다31309:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.241,
+        "input_tokens": 4533,
+        "output_tokens": 12,
+        "total_tokens": 4545
+      },
+      "structured_rerank_usage": {
+        "seconds": 1.347,
+        "input_tokens": 4154,
+        "output_tokens": 12,
+        "total_tokens": 4166
+      }
+    },
+    {
+      "question": "여러 사람이 만든 뮤지컬은 항상 하나의 공동저작물로 보나요?",
+      "gold": [
+        "2004마639"
+      ],
+      "baseline": [
+        "2004마639",
+        "2004마639",
+        "2004마639"
+      ],
+      "flat_reranked": [
+        "2004마639",
+        "2012도16066",
+        "2014도16517"
+      ],
+      "structured": [
+        "2004마639",
+        "2012도16066",
+        "2014도16517"
+      ],
+      "sections": [
+        "주문",
+        "법리",
+        "이유"
+      ],
+      "context_sections": [
+        "2004마639:주문",
+        "2004마639:법리",
+        "2012도16066:법리",
+        "2012도16066:이유",
+        "2014도16517:이유",
+        "2014도16517:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.059,
+        "input_tokens": 4642,
+        "output_tokens": 12,
+        "total_tokens": 4654
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.901,
+        "input_tokens": 4250,
+        "output_tokens": 12,
+        "total_tokens": 4262
+      }
+    },
+    {
+      "question": "저작권자의 허락을 받아 외국에서 판매된 정품을 국내에서 다시 판매하면 배포권 침해인가요?",
+      "gold": [
+        "2020도17863"
+      ],
+      "baseline": [
+        "2020도17863",
+        "2020도6425",
+        "2020도17863"
+      ],
+      "flat_reranked": [
+        "2020도17863",
+        "97도1769",
+        "2005도872"
+      ],
+      "structured": [
+        "2020도17863",
+        "2020다250561",
+        "2015도3352"
+      ],
+      "sections": [
+        "구체적 판단",
+        "이유",
+        "이유"
+      ],
+      "context_sections": [
+        "2020도17863:구체적 판단",
+        "2020도17863:이유",
+        "2020다250561:이유",
+        "2020다250561:이유",
+        "2015도3352:이유",
+        "2015도3352:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.23,
+        "input_tokens": 4795,
+        "output_tokens": 12,
+        "total_tokens": 4807
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.835,
+        "input_tokens": 4563,
+        "output_tokens": 6,
+        "total_tokens": 4569
+      }
+    },
+    {
+      "question": "음반 제작자의 권리는 작사·작곡가의 저작권과 별도로 인정되나요?",
+      "gold": [
+        "2020다244672"
+      ],
+      "baseline": [
+        "89도702",
+        "2013다56167",
+        "2005다74894"
+      ],
+      "flat_reranked": [
+        "2020다244672",
+        "2005다74894",
+        "2006다21002"
+      ],
+      "structured": [
+        "2006다21002",
+        "2001다60682",
+        "2020다244672"
+      ],
+      "sections": [
+        "법리",
+        "법리",
+        "주문"
+      ],
+      "context_sections": [
+        "2006다21002:법리",
+        "2006다21002:구체적 판단",
+        "2001다60682:법리",
+        "2020다244672:주문",
+        "2020다244672:법리"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.918,
+        "input_tokens": 4628,
+        "output_tokens": 12,
+        "total_tokens": 4640
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.975,
+        "input_tokens": 4516,
+        "output_tokens": 12,
+        "total_tokens": 4528
+      }
+    },
+    {
+      "question": "이미지 검색을 위해 사진을 작은 썸네일로 제공하는 것은 공정한 이용이 될 수 있나요?",
+      "gold": [
+        "2005도7793"
+      ],
+      "baseline": [
+        "2005도7793",
+        "2005도7793",
+        "2009다4343"
+      ],
+      "flat_reranked": [
+        "2005도7793",
+        "2009다76256",
+        "2009다4343"
+      ],
+      "structured": [
+        "2005도7793",
+        "2009다76256",
+        "2009다80637"
+      ],
+      "sections": [
+        "법리",
+        "구체적 판단",
+        "이유"
+      ],
+      "context_sections": [
+        "2005도7793:법리",
+        "2009다76256:구체적 판단",
+        "2009다76256:구체적 판단",
+        "2009다80637:이유",
+        "2009다80637:이유"
+      ],
+      "flat_evidence_hit": false,
+      "structured_evidence_hit": false,
+      "flat_rerank_usage": {
+        "seconds": 0.962,
+        "input_tokens": 4058,
+        "output_tokens": 12,
+        "total_tokens": 4070
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.865,
+        "input_tokens": 4060,
+        "output_tokens": 12,
+        "total_tokens": 4072
+      }
+    },
+    {
+      "question": "저작권 침해 불법 게시물의 링크를 영리적으로 계속 제공하면 방조 책임이 생길 수 있나요?",
+      "gold": [
+        "2017도19025"
+      ],
+      "baseline": [
+        "2017도19025",
+        "2017도19025",
+        "2017도19025"
+      ],
+      "flat_reranked": [
+        "2021도10903",
+        "2017도19025",
+        "2016도8040"
+      ],
+      "structured": [
+        "2021도10903",
+        "2017도19025",
+        "2016도8040"
+      ],
+      "sections": [
+        "구체적 판단",
+        "주문",
+        "이유"
+      ],
+      "context_sections": [
+        "2021도10903:구체적 판단",
+        "2017도19025:주문",
+        "2017도19025:법리",
+        "2016도8040:이유",
+        "2016도8040:사실관계"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 1.128,
+        "input_tokens": 1906,
+        "output_tokens": 12,
+        "total_tokens": 1918
+      },
+      "structured_rerank_usage": {
+        "seconds": 1.076,
+        "input_tokens": 1846,
+        "output_tokens": 12,
+        "total_tokens": 1858
+      }
+    },
+    {
+      "question": "원작을 조금 수정하면 모두 새로운 2차적 저작물로 보호받나요?",
+      "gold": [
+        "2004다18736"
+      ],
+      "baseline": [
+        "2020도6425",
+        "96다2460",
+        "2010도7234"
+      ],
+      "flat_reranked": [
+        "2010도7234",
+        "2010다66637",
+        "2004다18736"
+      ],
+      "structured": [
+        "99도863",
+        "2007다63409",
+        "2010도9498"
+      ],
+      "sections": [
+        "법리",
+        "이유",
+        "이유"
+      ],
+      "context_sections": [
+        "99도863:법리",
+        "2007다63409:이유",
+        "2007다63409:이유",
+        "2010도9498:이유"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": false,
+      "flat_rerank_usage": {
+        "seconds": 1.074,
+        "input_tokens": 4115,
+        "output_tokens": 12,
+        "total_tokens": 4127
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.841,
+        "input_tokens": 3571,
+        "output_tokens": 12,
+        "total_tokens": 3583
+      }
+    },
+    {
+      "question": "역사적 사실을 정리한 연표는 소재를 모아 배열했다는 이유만으로 편집저작물이 되나요?",
+      "gold": [
+        "92마1081"
+      ],
+      "baseline": [
+        "92마1081",
+        "92마1081",
+        "77누76"
+      ],
+      "flat_reranked": [
+        "92마1081",
+        "2020도13556",
+        "92도2963"
+      ],
+      "structured": [
+        "92마1081",
+        "2020도13556",
+        "2001다9359"
+      ],
+      "sections": [
+        "이유",
+        "이유",
+        "구체적 판단"
+      ],
+      "context_sections": [
+        "92마1081:이유",
+        "92마1081:구체적 판단",
+        "2020도13556:이유",
+        "2020도13556:법리",
+        "2001다9359:구체적 판단",
+        "2001다9359:구체적 판단"
+      ],
+      "flat_evidence_hit": true,
+      "structured_evidence_hit": true,
+      "flat_rerank_usage": {
+        "seconds": 0.989,
+        "input_tokens": 4583,
+        "output_tokens": 12,
+        "total_tokens": 4595
+      },
+      "structured_rerank_usage": {
+        "seconds": 0.931,
+        "input_tokens": 4536,
+        "output_tokens": 12,
+        "total_tokens": 4548
+      }
+    }
+  ]
+}

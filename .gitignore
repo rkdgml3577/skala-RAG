@@ -1,0 +1,16 @@
+.DS_Store
+.venv/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+node_modules/
+
+# 벡터 DB (재생성 가능)
+chroma_db/
+experiments/.copyright_index/
+experiments/.copyright_structured_index/
